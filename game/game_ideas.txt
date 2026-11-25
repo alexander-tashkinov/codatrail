@@ -1,0 +1,15 @@
+"fiende" som flyttar på sig för varje movment #DONE
+Välj svårhetsgrad för nivåerna, med "spöke", visa vilken riktning du pekar åt etc #DONE
+Ändra till 3 knappar
+skapa object för informations komunication
+Återställ bräda efter du har förlorat, behåll sekvens #DONE
+Måste stanna på målinjen
+Ha loop i en loop, och 9 ska ej vara max
+Eventuellt - för att gå in väggen #DONE
+Fullscrean
+Fiende vänder dåligt
+Eazy mode fungerar dåligt
+Implementera "plocka upp"
+
+
+kanske flytta movement sequence till sidan ist för under spelet så det blir lättare att se?

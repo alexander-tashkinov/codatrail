@@ -1,0 +1,16 @@
+# Level 2
+#   0 = Vägg
+#   1 = golv
+#   2 = mål (★)  
+#   6 = startposition för roboten (behandlas som golv vid inläsning)
+#   4 = nyckel
+#   5 = låst dörr
+#   7 = Rörlig fiende
+
+0 0 0 0 0 0 0 0
+0 1 1 1 1 1 2 0
+0 7 0 0 1 0 0 0
+0 1 0 0 0 0 0 0
+0 1 6 1 0 0 0 0
+0 1 0 0 0 0 0 0
+0 1 0 0 0 0 0 0 

@@ -1,0 +1,5 @@
+pygame
+firebase-admin
+# Raspberry Pi only (buttons and BMM150 magnetometer):
+gpiozero
+smbus2
